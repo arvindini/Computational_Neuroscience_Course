@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+
+# VSCode
+.vscode/
+
+# Data
+*.tar.gz
+data_and_scripts/
+*.pdf
+
+# Misc
+*.md5
+filelist.txt
