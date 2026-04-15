@@ -12,7 +12,7 @@ data_and_scripts/*
 !data_and_scripts/**/*.m
 !data_and_scripts/**/*.py
 *.pdf
-
+*.docx
 # Misc
 *.md5
 filelist.txt
